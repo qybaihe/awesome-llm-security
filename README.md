@@ -51,6 +51,7 @@
 - ![GitHub Repo stars](https://img.shields.io/github/stars/alexgreensh/repo-forensics?style=social) [**Repo Forensics**](https://github.com/alexgreensh/repo-forensics): Offline scanner for agent repos, skills, plugins, and MCP servers detecting supply-chain and injection risk
 - ![GitHub Repo stars](https://img.shields.io/github/stars/sinewaveai/agent-security-scanner-mcp?style=social) [**Agent Security Scanner MCP**](https://github.com/sinewaveai/agent-security-scanner-mcp) MCP server for scanning code for web vulnerabilities, prompt injection, and AI-hallucinated package detection
 - ![GitHub stars](https://img.shields.io/github/stars/wearetyomsmnv/Awesome-LLM-agent-Security?style=social) [**Awesome LLM Agent Security**](https://github.com/wearetyomsmnv/Awesome-LLM-agent-Security) LLM agent security resources, attacks, vulnerabilities
+- ![GitHub Repo stars](https://img.shields.io/github/stars/yanstd888/bloodwall?style=social)[**bloodwall**](https://github.com/yanstd888/bloodwall): Agent security firewall in Blood with secret redaction and MCP hash-pin scanning
 - [**Skill Safe**](https://skillsafe.online): Free hosted security checker for AI agent skills and MCP servers
 
 ---
